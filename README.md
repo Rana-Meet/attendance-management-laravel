@@ -1,5 +1,5 @@
+## Project Improvements
 
-<b><i> New Attendance Project </i></b>
-
-
-
+- Improved project documentation
+- Organized attendance management features
+- Laravel and PHP based application
