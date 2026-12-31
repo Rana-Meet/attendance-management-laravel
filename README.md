@@ -1,5 +1,4 @@
 
-
 ## Project Improvements
 
 - Improved project documentation
